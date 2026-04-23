@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Оплата отменена{% endblock %}
+
+{% block content %}
+<div class="alert alert-warning">
+    Оплата была отменена.
+</div>
+
+<a href="{% url 'home' %}" class="btn btn-secondary">Вернуться</a>
+{% endblock %}

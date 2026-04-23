@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Оплата успешна{% endblock %}
+
+{% block content %}
+<div class="alert alert-success">
+    Оплата завершена. Доступ к платному контенту будет выдан после подтверждения платежа.
+</div>
+
+<a href="{% url 'home' %}" class="btn btn-primary">На главную</a>
+{% endblock %}

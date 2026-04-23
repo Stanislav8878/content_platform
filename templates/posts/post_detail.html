@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.title }}{% endblock %}
+
+{% block content %}
+<div class="card shadow-sm">
+    <div class="card-body">
+        <div class="mb-3">
+            {% if post.is_paid %}
+                <span class="badge bg-warning text-dark">Платный пост</span>
+            {% else %}
+                <span class="badge bg-success">Бесплатный пост</span>
+            {% endif %}
+        </div>
+
+        <h1 class="mb-3">{{ post.title }}</h1>
+
+        <p class="text-muted">
+            Автор: {{ post.author }} |
+            Создано: {{ post.created_at|date:"d.m.Y H:i" }}
+        </p>
+
+        <hr>
+
+        <div class="post-content">
+            {{ post.content|linebreaks }}
+        </div>
+    </div>
+</div>
+{% endblock %}
